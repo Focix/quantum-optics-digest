@@ -1442,7 +1442,7 @@
    "pool": "B",
    "tags": [],
    "cite": {
-    "citationCount": 0,
+    "citationCount": 1,
     "venue": "",
     "openalex": "https://openalex.org/W7225181855"
    },
@@ -1728,7 +1728,7 @@
     "platform:sc"
    ],
    "cite": {
-    "citationCount": 1,
+    "citationCount": 2,
     "venue": "",
     "openalex": "https://openalex.org/W7225314772"
    },
@@ -2222,7 +2222,7 @@
     "computing"
    ],
    "cite": {
-    "citationCount": 1,
+    "citationCount": 2,
     "venue": "",
     "openalex": "https://openalex.org/W7225405392"
    },
