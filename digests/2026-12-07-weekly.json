@@ -243,7 +243,7 @@
    "pool": "C",
    "tags": [],
    "cite": {
-    "citationCount": 0,
+    "citationCount": 1,
     "venue": "",
     "openalex": "https://openalex.org/W7242222569"
    },
@@ -819,7 +819,7 @@
    "pool": "C",
    "tags": [],
    "cite": {
-    "citationCount": 0,
+    "citationCount": 1,
     "venue": "",
     "openalex": "https://openalex.org/W7242016803"
    },
@@ -1150,7 +1150,11 @@
    "submitted": "2026-12-04",
    "pool": "C",
    "tags": [],
-   "cite": null,
+   "cite": {
+    "citationCount": 0,
+    "venue": "",
+    "openalex": "https://openalex.org/W7247723241"
+   },
    "url": null,
    "section": "C",
    "score": 55,
@@ -1197,7 +1201,7 @@
    "pool": "B",
    "tags": [],
    "cite": {
-    "citationCount": 0,
+    "citationCount": 1,
     "venue": "",
     "openalex": "https://openalex.org/W7241589597"
    },
@@ -1652,7 +1656,11 @@
    "submitted": "2026-12-04",
    "pool": "C",
    "tags": [],
-   "cite": null,
+   "cite": {
+    "citationCount": 0,
+    "venue": "",
+    "openalex": "https://openalex.org/W7247341082"
+   },
    "url": null,
    "section": "C",
    "score": 45,
@@ -2302,7 +2310,7 @@
     "platform:sc"
    ],
    "cite": {
-    "citationCount": 0,
+    "citationCount": 1,
     "venue": "",
     "openalex": "https://openalex.org/W7242589579"
    },
@@ -2551,7 +2559,11 @@
    "submitted": "2026-12-04",
    "pool": "C",
    "tags": [],
-   "cite": null,
+   "cite": {
+    "citationCount": 0,
+    "venue": "",
+    "openalex": "https://openalex.org/W7247341128"
+   },
    "url": null,
    "section": "C",
    "score": 20,
@@ -2773,7 +2785,7 @@
    "pool": "B",
    "tags": [],
    "cite": {
-    "citationCount": 0,
+    "citationCount": 1,
     "venue": "",
     "openalex": "https://openalex.org/W7241598864"
    },
@@ -2823,7 +2835,11 @@
    "submitted": "2026-12-04",
    "pool": "C",
    "tags": [],
-   "cite": null,
+   "cite": {
+    "citationCount": 0,
+    "venue": "",
+    "openalex": "https://openalex.org/W7247341255"
+   },
    "url": null,
    "section": "C",
    "score": 15,
@@ -2847,7 +2863,11 @@
    "submitted": "2026-12-03",
    "pool": "C",
    "tags": [],
-   "cite": null,
+   "cite": {
+    "citationCount": 0,
+    "venue": "",
+    "openalex": "https://openalex.org/W7247340536"
+   },
    "url": null,
    "section": "C",
    "score": 15,

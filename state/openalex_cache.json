@@ -4769,7 +4769,7 @@
 "openalex": "https://openalex.org/W7225271185",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.05444": {
 "data": {
@@ -5089,7 +5089,7 @@
 "openalex": "https://openalex.org/W7225753387",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.10282": {
 "data": {
@@ -5097,7 +5097,7 @@
 "openalex": "https://openalex.org/W7225738855",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.10295": {
 "data": {
@@ -5105,7 +5105,7 @@
 "openalex": "https://openalex.org/W7225737247",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.10351": {
 "data": {
@@ -5113,7 +5113,7 @@
 "openalex": "https://openalex.org/W7225706035",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.10442": {
 "data": {
@@ -5121,7 +5121,7 @@
 "openalex": "https://openalex.org/W7225756708",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.10500": {
 "data": {
@@ -5129,7 +5129,7 @@
 "openalex": "https://openalex.org/W7225724468",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.10615": {
 "data": {
@@ -5137,7 +5137,7 @@
 "openalex": "https://openalex.org/W7225730779",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.10687": {
 "data": {
@@ -5145,7 +5145,7 @@
 "openalex": "https://openalex.org/W7225753709",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.10915": {
 "data": {
@@ -5153,7 +5153,7 @@
 "openalex": "https://openalex.org/W7225713899",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.10988": {
 "data": {
@@ -5161,7 +5161,7 @@
 "openalex": "https://openalex.org/W7225723419",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.11044": {
 "data": {
@@ -5169,7 +5169,7 @@
 "openalex": "https://openalex.org/W7225738562",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.11356": {
 "data": {
@@ -5177,7 +5177,7 @@
 "openalex": "https://openalex.org/W7225740999",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.11468": {
 "data": {
@@ -5185,7 +5185,7 @@
 "openalex": "https://openalex.org/W7225716729",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.11568": {
 "data": {
@@ -5193,7 +5193,7 @@
 "openalex": "https://openalex.org/W7225727724",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.11590": {
 "data": {
@@ -5201,7 +5201,7 @@
 "openalex": "https://openalex.org/W7225724036",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.11754": {
 "data": {
@@ -5209,15 +5209,15 @@
 "openalex": "https://openalex.org/W7225708845",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.11824": {
 "data": {
-"citationCount": 0,
+"citationCount": 1,
 "openalex": "https://openalex.org/W7225695625",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.11973": {
 "data": {
@@ -5225,7 +5225,7 @@
 "openalex": "https://openalex.org/W7225716848",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.12044": {
 "data": {
@@ -5233,11 +5233,11 @@
 "openalex": "https://openalex.org/W7225726679",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.12072": {
 "data": null,
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.12259": {
 "data": {
@@ -5245,7 +5245,7 @@
 "openalex": "https://openalex.org/W7225707484",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.12280": {
 "data": {
@@ -5253,7 +5253,7 @@
 "openalex": "https://openalex.org/W7225740467",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.12285": {
 "data": {
@@ -5261,7 +5261,7 @@
 "openalex": "https://openalex.org/W7225701426",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.12481": {
 "data": {
@@ -5269,7 +5269,7 @@
 "openalex": "https://openalex.org/W7225697326",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.12548": {
 "data": {
@@ -5277,7 +5277,7 @@
 "openalex": "https://openalex.org/W7225710655",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.12576": {
 "data": {
@@ -5285,7 +5285,7 @@
 "openalex": "https://openalex.org/W7225720230",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.12727": {
 "data": {
@@ -5293,7 +5293,7 @@
 "openalex": "https://openalex.org/W7225692595",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.12876": {
 "data": {
@@ -5301,7 +5301,7 @@
 "openalex": "https://openalex.org/W7225713115",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.12882": {
 "data": {
@@ -5309,7 +5309,7 @@
 "openalex": "https://openalex.org/W7225712072",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.13079": {
 "data": {
@@ -5317,7 +5317,7 @@
 "openalex": "https://openalex.org/W7225821293",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.13084": {
 "data": {
@@ -5325,7 +5325,7 @@
 "openalex": "https://openalex.org/W7225835531",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.13157": {
 "data": {
@@ -5333,7 +5333,7 @@
 "openalex": "https://openalex.org/W7225805014",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.13175": {
 "data": {
@@ -5341,7 +5341,7 @@
 "openalex": "https://openalex.org/W7225802528",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.13221": {
 "data": {
@@ -5349,7 +5349,7 @@
 "openalex": "https://openalex.org/W7225791746",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.13465": {
 "data": {
@@ -5357,7 +5357,7 @@
 "openalex": "https://openalex.org/W7225790394",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.13471": {
 "data": {
@@ -5365,7 +5365,7 @@
 "openalex": "https://openalex.org/W7225793941",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.13665": {
 "data": {
@@ -5373,7 +5373,7 @@
 "openalex": "https://openalex.org/W7225803461",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.13791": {
 "data": {
@@ -5381,7 +5381,7 @@
 "openalex": "https://openalex.org/W7225778189",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.13799": {
 "data": {
@@ -5389,7 +5389,7 @@
 "openalex": "https://openalex.org/W7225821398",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.13815": {
 "data": {
@@ -5397,7 +5397,7 @@
 "openalex": "https://openalex.org/W7225825504",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.13900": {
 "data": {
@@ -5405,7 +5405,7 @@
 "openalex": "https://openalex.org/W7225782914",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.13903": {
 "data": {
@@ -5413,7 +5413,7 @@
 "openalex": "https://openalex.org/W7225786757",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.14000": {
 "data": {
@@ -5421,7 +5421,7 @@
 "openalex": "https://openalex.org/W7225835202",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.14035": {
 "data": {
@@ -5429,23 +5429,23 @@
 "openalex": "https://openalex.org/W7225780271",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.14044": {
 "data": {
-"citationCount": 0,
+"citationCount": 1,
 "openalex": "https://openalex.org/W7225818555",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.14114": {
 "data": {
-"citationCount": 0,
+"citationCount": 1,
 "openalex": "https://openalex.org/W7225819483",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.14201": {
 "data": {
@@ -5453,15 +5453,15 @@
 "openalex": "https://openalex.org/W7225832244",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.14231": {
 "data": {
-"citationCount": 0,
+"citationCount": 1,
 "openalex": "https://openalex.org/W7225791979",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.14236": {
 "data": {
@@ -5469,7 +5469,7 @@
 "openalex": "https://openalex.org/W7225783221",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.14291": {
 "data": {
@@ -5477,11 +5477,11 @@
 "openalex": "https://openalex.org/W7225828887",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.14358": {
 "data": null,
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.14364": {
 "data": {
@@ -5489,7 +5489,7 @@
 "openalex": "https://openalex.org/W7225812165",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.14391": {
 "data": {
@@ -5497,15 +5497,15 @@
 "openalex": "https://openalex.org/W7225812275",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.14398": {
 "data": {
-"citationCount": 0,
+"citationCount": 1,
 "openalex": "https://openalex.org/W7225830432",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.14422": {
 "data": {
@@ -5513,7 +5513,7 @@
 "openalex": "https://openalex.org/W7225812708",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.14427": {
 "data": {
@@ -5521,7 +5521,7 @@
 "openalex": "https://openalex.org/W7225829339",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.14474": {
 "data": {
@@ -5529,15 +5529,15 @@
 "openalex": "https://openalex.org/W7225815163",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.14484": {
 "data": {
-"citationCount": 2,
+"citationCount": 4,
 "openalex": "https://openalex.org/W7225830922",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.14583": {
 "data": {
@@ -5545,7 +5545,7 @@
 "openalex": "https://openalex.org/W7226001005",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.14611": {
 "data": {
@@ -5553,11 +5553,11 @@
 "openalex": "https://openalex.org/W7226021407",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.14622": {
 "data": null,
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.14629": {
 "data": {
@@ -5565,7 +5565,7 @@
 "openalex": "https://openalex.org/W7225997029",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.14637": {
 "data": {
@@ -5573,7 +5573,7 @@
 "openalex": "https://openalex.org/W7226001272",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.14653": {
 "data": {
@@ -5581,7 +5581,7 @@
 "openalex": "https://openalex.org/W7225987798",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.14706": {
 "data": {
@@ -5589,7 +5589,7 @@
 "openalex": "https://openalex.org/W7226021676",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.14908": {
 "data": {
@@ -5597,7 +5597,7 @@
 "openalex": "https://openalex.org/W7226004897",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.14930": {
 "data": {
@@ -5605,7 +5605,7 @@
 "openalex": "https://openalex.org/W7226035420",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.14944": {
 "data": {
@@ -5613,7 +5613,7 @@
 "openalex": "https://openalex.org/W7225992531",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.14963": {
 "data": {
@@ -5621,15 +5621,15 @@
 "openalex": "https://openalex.org/W7226015403",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.14968": {
 "data": {
-"citationCount": 0,
+"citationCount": 1,
 "openalex": "https://openalex.org/W7226039376",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.15021": {
 "data": {
@@ -5637,7 +5637,7 @@
 "openalex": "https://openalex.org/W7226018565",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.15189": {
 "data": {
@@ -5645,7 +5645,7 @@
 "openalex": "https://openalex.org/W7226014025",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.15262": {
 "data": {
@@ -5653,7 +5653,7 @@
 "openalex": "https://openalex.org/W7225999292",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.15416": {
 "data": {
@@ -5661,7 +5661,7 @@
 "openalex": "https://openalex.org/W7225994328",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.15468": {
 "data": {
@@ -5669,7 +5669,7 @@
 "openalex": "https://openalex.org/W7226009701",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.15504": {
 "data": {
@@ -5677,7 +5677,7 @@
 "openalex": "https://openalex.org/W7226030533",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.15516": {
 "data": {
@@ -5685,7 +5685,7 @@
 "openalex": "https://openalex.org/W7226012623",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.15608": {
 "data": {
@@ -5693,7 +5693,7 @@
 "openalex": "https://openalex.org/W7225995715",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.15623": {
 "data": {
@@ -5701,7 +5701,7 @@
 "openalex": "https://openalex.org/W7226001579",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.15640": {
 "data": {
@@ -5709,7 +5709,7 @@
 "openalex": "https://openalex.org/W7225992933",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.15642": {
 "data": {
@@ -5717,7 +5717,7 @@
 "openalex": "https://openalex.org/W7226036317",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.15670": {
 "data": {
@@ -5725,15 +5725,15 @@
 "openalex": "https://openalex.org/W7226013374",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.15757": {
 "data": {
-"citationCount": 0,
+"citationCount": 1,
 "openalex": "https://openalex.org/W7226025318",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.15820": {
 "data": {
@@ -5741,7 +5741,7 @@
 "openalex": "https://openalex.org/W7225999465",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.15871": {
 "data": {
@@ -5749,7 +5749,7 @@
 "openalex": "https://openalex.org/W7226033235",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.15898": {
 "data": {
@@ -5757,7 +5757,7 @@
 "openalex": "https://openalex.org/W7225995814",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.16053": {
 "data": {
@@ -5765,7 +5765,7 @@
 "openalex": "https://openalex.org/W7226035531",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.16071": {
 "data": {
@@ -5773,7 +5773,7 @@
 "openalex": "https://openalex.org/W7226012143",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.16184": {
 "data": {
@@ -5781,7 +5781,7 @@
 "openalex": "https://openalex.org/W7226022874",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.16211": {
 "data": {
@@ -5789,7 +5789,7 @@
 "openalex": "https://openalex.org/W7225986874",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.16223": {
 "data": {
@@ -5797,7 +5797,7 @@
 "openalex": "https://openalex.org/W7226034085",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.16229": {
 "data": {
@@ -5805,11 +5805,11 @@
 "openalex": "https://openalex.org/W7226038126",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.16401": {
 "data": null,
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.16519": {
 "data": {
@@ -5817,7 +5817,7 @@
 "openalex": "https://openalex.org/W7226008121",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.16524": {
 "data": {
@@ -5825,7 +5825,7 @@
 "openalex": "https://openalex.org/W7225997323",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.16563": {
 "data": {
@@ -5833,7 +5833,7 @@
 "openalex": "https://openalex.org/W7225997508",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.16595": {
 "data": {
@@ -5841,11 +5841,11 @@
 "openalex": "https://openalex.org/W7226013470",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.16607": {
 "data": null,
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.16639": {
 "data": {
@@ -5853,7 +5853,7 @@
 "openalex": "https://openalex.org/W7226026265",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.16717": {
 "data": {
@@ -5861,7 +5861,7 @@
 "openalex": "https://openalex.org/W7226010410",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.16726": {
 "data": {
@@ -5869,11 +5869,11 @@
 "openalex": "https://openalex.org/W7226002586",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.16774": {
 "data": null,
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.16794": {
 "data": {
@@ -5881,7 +5881,7 @@
 "openalex": "https://openalex.org/W7226034557",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.16917": {
 "data": {
@@ -5889,7 +5889,7 @@
 "openalex": "https://openalex.org/W7226034032",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.17048": {
 "data": {
@@ -5897,7 +5897,7 @@
 "openalex": "https://openalex.org/W7226019943",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.17109": {
 "data": {
@@ -5905,7 +5905,7 @@
 "openalex": "https://openalex.org/W7226037275",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.17268": {
 "data": {
@@ -5913,11 +5913,11 @@
 "openalex": "https://openalex.org/W7225990633",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.17295": {
 "data": null,
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.17388": {
 "data": {
@@ -5925,7 +5925,7 @@
 "openalex": "https://openalex.org/W7233696973",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.17398": {
 "data": {
@@ -5933,7 +5933,7 @@
 "openalex": "https://openalex.org/W7234273469",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.17431": {
 "data": {
@@ -5941,7 +5941,7 @@
 "openalex": "https://openalex.org/W7233996564",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.17434": {
 "data": {
@@ -5949,7 +5949,7 @@
 "openalex": "https://openalex.org/W7233918627",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.17511": {
 "data": {
@@ -5957,7 +5957,7 @@
 "openalex": "https://openalex.org/W7233941166",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.17534": {
 "data": {
@@ -5965,15 +5965,11 @@
 "openalex": "https://openalex.org/W7234453243",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.17562": {
-"data": {
-"citationCount": 1,
-"openalex": "https://openalex.org/W7233973792",
-"venue": ""
-},
-"fetched": "2026-12-07"
+"data": null,
+"fetched": "2026-12-14"
 },
 "2611.17588": {
 "data": {
@@ -5981,7 +5977,7 @@
 "openalex": "https://openalex.org/W7234357011",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.17729": {
 "data": {
@@ -5989,7 +5985,7 @@
 "openalex": "https://openalex.org/W7234299858",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.17906": {
 "data": {
@@ -5997,7 +5993,7 @@
 "openalex": "https://openalex.org/W7234612650",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.17941": {
 "data": {
@@ -6005,7 +6001,7 @@
 "openalex": "https://openalex.org/W7234485840",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.17988": {
 "data": {
@@ -6013,11 +6009,11 @@
 "openalex": "https://openalex.org/W7234268387",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.18091": {
 "data": null,
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.18136": {
 "data": {
@@ -6025,7 +6021,7 @@
 "openalex": "https://openalex.org/W7234624673",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.18243": {
 "data": {
@@ -6033,7 +6029,7 @@
 "openalex": "https://openalex.org/W7234138569",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.18278": {
 "data": {
@@ -6041,7 +6037,7 @@
 "openalex": "https://openalex.org/W7234323396",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.18279": {
 "data": {
@@ -6049,7 +6045,7 @@
 "openalex": "https://openalex.org/W7233992711",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.18385": {
 "data": {
@@ -6057,7 +6053,7 @@
 "openalex": "https://openalex.org/W7233942806",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.18413": {
 "data": {
@@ -6065,7 +6061,7 @@
 "openalex": "https://openalex.org/W7234165060",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.18419": {
 "data": {
@@ -6073,7 +6069,7 @@
 "openalex": "https://openalex.org/W7234354199",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.18436": {
 "data": {
@@ -6081,7 +6077,7 @@
 "openalex": "https://openalex.org/W7234076077",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.18439": {
 "data": {
@@ -6089,7 +6085,7 @@
 "openalex": "https://openalex.org/W7233792706",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.18501": {
 "data": {
@@ -6097,7 +6093,7 @@
 "openalex": "https://openalex.org/W7234326959",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.18530": {
 "data": {
@@ -6105,7 +6101,7 @@
 "openalex": "https://openalex.org/W7234215443",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.18755": {
 "data": {
@@ -6113,7 +6109,7 @@
 "openalex": "https://openalex.org/W7235408957",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.18839": {
 "data": {
@@ -6121,7 +6117,7 @@
 "openalex": "https://openalex.org/W7235729579",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.18869": {
 "data": {
@@ -6129,7 +6125,7 @@
 "openalex": "https://openalex.org/W7234992910",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.18888": {
 "data": {
@@ -6137,7 +6133,7 @@
 "openalex": "https://openalex.org/W7235121355",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.18901": {
 "data": {
@@ -6145,7 +6141,7 @@
 "openalex": "https://openalex.org/W7235784458",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.18909": {
 "data": {
@@ -6153,7 +6149,7 @@
 "openalex": "https://openalex.org/W7235334630",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.18924": {
 "data": {
@@ -6161,7 +6157,7 @@
 "openalex": "https://openalex.org/W7235293772",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.18958": {
 "data": {
@@ -6169,7 +6165,7 @@
 "openalex": "https://openalex.org/W7235025745",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.18965": {
 "data": {
@@ -6177,7 +6173,7 @@
 "openalex": "https://openalex.org/W7234816900",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.19139": {
 "data": {
@@ -6185,7 +6181,7 @@
 "openalex": "https://openalex.org/W7234719591",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.19142": {
 "data": {
@@ -6193,7 +6189,7 @@
 "openalex": "https://openalex.org/W7235089870",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.19570": {
 "data": {
@@ -6201,7 +6197,7 @@
 "openalex": "https://openalex.org/W7235475367",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.19575": {
 "data": {
@@ -6209,7 +6205,7 @@
 "openalex": "https://openalex.org/W7235129941",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.19598": {
 "data": {
@@ -6217,11 +6213,11 @@
 "openalex": "https://openalex.org/W7234927497",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.19718": {
 "data": null,
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.19773": {
 "data": {
@@ -6229,7 +6225,7 @@
 "openalex": "https://openalex.org/W7235300455",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.19802": {
 "data": {
@@ -6237,7 +6233,7 @@
 "openalex": "https://openalex.org/W7234718253",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.19836": {
 "data": {
@@ -6245,7 +6241,7 @@
 "openalex": "https://openalex.org/W7235181389",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.19843": {
 "data": {
@@ -6253,7 +6249,7 @@
 "openalex": "https://openalex.org/W7235144858",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.19919": {
 "data": {
@@ -6261,7 +6257,7 @@
 "openalex": "https://openalex.org/W7234938566",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.19952": {
 "data": {
@@ -6269,7 +6265,7 @@
 "openalex": "https://openalex.org/W7235737957",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.20111": {
 "data": {
@@ -6277,7 +6273,7 @@
 "openalex": "https://openalex.org/W7234830111",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.20194": {
 "data": {
@@ -6285,7 +6281,7 @@
 "openalex": "https://openalex.org/W7234853257",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.20482": {
 "data": {
@@ -6293,15 +6289,15 @@
 "openalex": "https://openalex.org/W7235669327",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.20488": {
 "data": {
-"citationCount": 0,
+"citationCount": 1,
 "openalex": "https://openalex.org/W7235161754",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.20528": {
 "data": {
@@ -6309,7 +6305,7 @@
 "openalex": "https://openalex.org/W7235628741",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.20667": {
 "data": {
@@ -6317,7 +6313,7 @@
 "openalex": "https://openalex.org/W7234882598",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.20750": {
 "data": {
@@ -6325,7 +6321,7 @@
 "openalex": "https://openalex.org/W7235679164",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.20954": {
 "data": {
@@ -6333,7 +6329,7 @@
 "openalex": "https://openalex.org/W7234775931",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.20988": {
 "data": {
@@ -6341,7 +6337,7 @@
 "openalex": "https://openalex.org/W7235511861",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.21044": {
 "data": {
@@ -6349,7 +6345,7 @@
 "openalex": "https://openalex.org/W7234765818",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.21085": {
 "data": {
@@ -6357,7 +6353,7 @@
 "openalex": "https://openalex.org/W7235412025",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.21110": {
 "data": {
@@ -6365,7 +6361,7 @@
 "openalex": "https://openalex.org/W7235369421",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.21183": {
 "data": {
@@ -6373,7 +6369,7 @@
 "openalex": "https://openalex.org/W7235430532",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.21291": {
 "data": {
@@ -6381,7 +6377,7 @@
 "openalex": "https://openalex.org/W7235307300",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.21397": {
 "data": {
@@ -6389,7 +6385,7 @@
 "openalex": "https://openalex.org/W7235676778",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.21448": {
 "data": {
@@ -6397,7 +6393,7 @@
 "openalex": "https://openalex.org/W7235063824",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.21593": {
 "data": {
@@ -6405,7 +6401,7 @@
 "openalex": "https://openalex.org/W7235303429",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.21689": {
 "data": {
@@ -6413,7 +6409,7 @@
 "openalex": "https://openalex.org/W7236500670",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.21745": {
 "data": {
@@ -6421,7 +6417,7 @@
 "openalex": "https://openalex.org/W7236205490",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.21762": {
 "data": {
@@ -6429,7 +6425,7 @@
 "openalex": "https://openalex.org/W7235977537",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.21869": {
 "data": {
@@ -6437,7 +6433,7 @@
 "openalex": "https://openalex.org/W7235844432",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.21880": {
 "data": {
@@ -6445,7 +6441,7 @@
 "openalex": "https://openalex.org/W7235885854",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.21999": {
 "data": {
@@ -6453,7 +6449,7 @@
 "openalex": "https://openalex.org/W7236472909",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.22057": {
 "data": {
@@ -6461,7 +6457,7 @@
 "openalex": "https://openalex.org/W7236183425",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.22108": {
 "data": {
@@ -6469,7 +6465,7 @@
 "openalex": "https://openalex.org/W7236056879",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.22172": {
 "data": {
@@ -6477,7 +6473,7 @@
 "openalex": "https://openalex.org/W7236498296",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.22203": {
 "data": {
@@ -6485,7 +6481,7 @@
 "openalex": "https://openalex.org/W7236483841",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.22238": {
 "data": {
@@ -6493,7 +6489,7 @@
 "openalex": "https://openalex.org/W7235891727",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.22268": {
 "data": {
@@ -6501,7 +6497,7 @@
 "openalex": "https://openalex.org/W7236012199",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.22330": {
 "data": {
@@ -6509,15 +6505,11 @@
 "openalex": "https://openalex.org/W7236041830",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.22331": {
-"data": {
-"citationCount": 0,
-"openalex": "https://openalex.org/W7236210923",
-"venue": ""
-},
-"fetched": "2026-12-07"
+"data": null,
+"fetched": "2026-12-14"
 },
 "2611.22362": {
 "data": {
@@ -6525,7 +6517,7 @@
 "openalex": "https://openalex.org/W7236310524",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.22432": {
 "data": {
@@ -6533,7 +6525,7 @@
 "openalex": "https://openalex.org/W7236207658",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.22452": {
 "data": {
@@ -6541,7 +6533,7 @@
 "openalex": "https://openalex.org/W7236120916",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.22546": {
 "data": {
@@ -6549,7 +6541,7 @@
 "openalex": "https://openalex.org/W7235861495",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.22625": {
 "data": {
@@ -6557,7 +6549,7 @@
 "openalex": "https://openalex.org/W7235984526",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.22742": {
 "data": {
@@ -6565,7 +6557,7 @@
 "openalex": "https://openalex.org/W7236300364",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.22798": {
 "data": {
@@ -6573,7 +6565,7 @@
 "openalex": "https://openalex.org/W7235922866",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.22921": {
 "data": {
@@ -6581,7 +6573,7 @@
 "openalex": "https://openalex.org/W7236046458",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.23005": {
 "data": {
@@ -6589,7 +6581,7 @@
 "openalex": "https://openalex.org/W7236013167",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.23046": {
 "data": {
@@ -6597,15 +6589,15 @@
 "openalex": "https://openalex.org/W7236127920",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.23165": {
 "data": {
-"citationCount": 0,
+"citationCount": 1,
 "openalex": "https://openalex.org/W7236354490",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.23352": {
 "data": {
@@ -6613,7 +6605,7 @@
 "openalex": "https://openalex.org/W7236806340",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.23383": {
 "data": {
@@ -6621,7 +6613,7 @@
 "openalex": "https://openalex.org/W7236570894",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.23418": {
 "data": {
@@ -6629,7 +6621,7 @@
 "openalex": "https://openalex.org/W7236579820",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.23482": {
 "data": {
@@ -6637,7 +6629,7 @@
 "openalex": "https://openalex.org/W7236582876",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.23712": {
 "data": {
@@ -6645,7 +6637,7 @@
 "openalex": "https://openalex.org/W7236794538",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.23825": {
 "data": {
@@ -6653,7 +6645,7 @@
 "openalex": "https://openalex.org/W7236813877",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.23836": {
 "data": {
@@ -6661,7 +6653,7 @@
 "openalex": "https://openalex.org/W7236608250",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.23971": {
 "data": {
@@ -6669,7 +6661,7 @@
 "openalex": "https://openalex.org/W7236632584",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.23977": {
 "data": {
@@ -6677,15 +6669,15 @@
 "openalex": "https://openalex.org/W7236685348",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.24116": {
 "data": {
-"citationCount": 0,
+"citationCount": 1,
 "openalex": "https://openalex.org/W7236700389",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.24335": {
 "data": {
@@ -6693,7 +6685,7 @@
 "openalex": "https://openalex.org/W7236653528",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.24342": {
 "data": {
@@ -6701,7 +6693,7 @@
 "openalex": "https://openalex.org/W7236660442",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.24351": {
 "data": {
@@ -6709,7 +6701,7 @@
 "openalex": "https://openalex.org/W7236798245",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.24358": {
 "data": {
@@ -6717,7 +6709,7 @@
 "openalex": "https://openalex.org/W7236614911",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.24524": {
 "data": {
@@ -6725,7 +6717,7 @@
 "openalex": "https://openalex.org/W7236813269",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.24557": {
 "data": {
@@ -6733,7 +6725,7 @@
 "openalex": "https://openalex.org/W7236602805",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.24604": {
 "data": {
@@ -6741,7 +6733,7 @@
 "openalex": "https://openalex.org/W7236853850",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.24605": {
 "data": {
@@ -6749,7 +6741,7 @@
 "openalex": "https://openalex.org/W7236584289",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.24743": {
 "data": {
@@ -6757,7 +6749,7 @@
 "openalex": "https://openalex.org/W7236675347",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.24754": {
 "data": {
@@ -6765,7 +6757,7 @@
 "openalex": "https://openalex.org/W7236752295",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.24861": {
 "data": {
@@ -6773,7 +6765,7 @@
 "openalex": "https://openalex.org/W7236634875",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.24970": {
 "data": {
@@ -6781,7 +6773,7 @@
 "openalex": "https://openalex.org/W7237154969",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.25013": {
 "data": {
@@ -6789,7 +6781,7 @@
 "openalex": "https://openalex.org/W7237045050",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.25030": {
 "data": {
@@ -6797,7 +6789,7 @@
 "openalex": "https://openalex.org/W7237166165",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.25053": {
 "data": {
@@ -6805,7 +6797,7 @@
 "openalex": "https://openalex.org/W7237061581",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.25095": {
 "data": {
@@ -6813,7 +6805,7 @@
 "openalex": "https://openalex.org/W7237148690",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.25229": {
 "data": {
@@ -6821,7 +6813,7 @@
 "openalex": "https://openalex.org/W7237198777",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.25323": {
 "data": {
@@ -6829,7 +6821,7 @@
 "openalex": "https://openalex.org/W7237008533",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.25384": {
 "data": {
@@ -6837,7 +6829,7 @@
 "openalex": "https://openalex.org/W7237215801",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.25407": {
 "data": {
@@ -6845,7 +6837,7 @@
 "openalex": "https://openalex.org/W7237138172",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.25428": {
 "data": {
@@ -6853,7 +6845,7 @@
 "openalex": "https://openalex.org/W7237000548",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.25592": {
 "data": {
@@ -6861,7 +6853,7 @@
 "openalex": "https://openalex.org/W7237191734",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.25672": {
 "data": {
@@ -6869,7 +6861,7 @@
 "openalex": "https://openalex.org/W7237027284",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.25705": {
 "data": {
@@ -6877,7 +6869,7 @@
 "openalex": "https://openalex.org/W7237112459",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.25742": {
 "data": {
@@ -6885,7 +6877,7 @@
 "openalex": "https://openalex.org/W7236992371",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.25789": {
 "data": {
@@ -6893,7 +6885,7 @@
 "openalex": "https://openalex.org/W7237131632",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.25808": {
 "data": {
@@ -6901,7 +6893,7 @@
 "openalex": "https://openalex.org/W7237209239",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.26012": {
 "data": {
@@ -6909,7 +6901,7 @@
 "openalex": "https://openalex.org/W7237173789",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.26052": {
 "data": {
@@ -6917,7 +6909,7 @@
 "openalex": "https://openalex.org/W7237021789",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.26147": {
 "data": {
@@ -6925,7 +6917,7 @@
 "openalex": "https://openalex.org/W7237145836",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.26214": {
 "data": {
@@ -6933,7 +6925,7 @@
 "openalex": "https://openalex.org/W7237187349",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.26298": {
 "data": {
@@ -6941,7 +6933,7 @@
 "openalex": "https://openalex.org/W7237102776",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.26315": {
 "data": {
@@ -6949,7 +6941,7 @@
 "openalex": "https://openalex.org/W7237050562",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.26321": {
 "data": {
@@ -6957,7 +6949,7 @@
 "openalex": "https://openalex.org/W7237040960",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.26371": {
 "data": {
@@ -6965,7 +6957,7 @@
 "openalex": "https://openalex.org/W7237239096",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.26398": {
 "data": {
@@ -6973,7 +6965,7 @@
 "openalex": "https://openalex.org/W7237199194",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.26724": {
 "data": {
@@ -6981,7 +6973,7 @@
 "openalex": "https://openalex.org/W7238728524",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.26747": {
 "data": {
@@ -6989,7 +6981,7 @@
 "openalex": "https://openalex.org/W7238774462",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.26886": {
 "data": {
@@ -6997,7 +6989,7 @@
 "openalex": "https://openalex.org/W7238859587",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.26889": {
 "data": {
@@ -7005,7 +6997,7 @@
 "openalex": "https://openalex.org/W7238824762",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.26959": {
 "data": {
@@ -7013,7 +7005,7 @@
 "openalex": "https://openalex.org/W7238771384",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.26971": {
 "data": {
@@ -7021,7 +7013,7 @@
 "openalex": "https://openalex.org/W7238829421",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.27064": {
 "data": {
@@ -7029,7 +7021,7 @@
 "openalex": "https://openalex.org/W7238895021",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.27135": {
 "data": {
@@ -7037,7 +7029,7 @@
 "openalex": "https://openalex.org/W7238865220",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.27173": {
 "data": {
@@ -7045,7 +7037,7 @@
 "openalex": "https://openalex.org/W7238808456",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.27200": {
 "data": {
@@ -7053,7 +7045,7 @@
 "openalex": "https://openalex.org/W7238731589",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.27256": {
 "data": {
@@ -7061,7 +7053,7 @@
 "openalex": "https://openalex.org/W7238813287",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.27267": {
 "data": {
@@ -7069,7 +7061,7 @@
 "openalex": "https://openalex.org/W7238867593",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.27299": {
 "data": {
@@ -7077,7 +7069,7 @@
 "openalex": "https://openalex.org/W7238893944",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.27364": {
 "data": {
@@ -7085,7 +7077,7 @@
 "openalex": "https://openalex.org/W7238745569",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.27423": {
 "data": {
@@ -7093,7 +7085,7 @@
 "openalex": "https://openalex.org/W7238792896",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.27572": {
 "data": {
@@ -7101,7 +7093,7 @@
 "openalex": "https://openalex.org/W7238769026",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.27601": {
 "data": {
@@ -7109,7 +7101,7 @@
 "openalex": "https://openalex.org/W7238785885",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.27632": {
 "data": {
@@ -7117,7 +7109,7 @@
 "openalex": "https://openalex.org/W7238807208",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.27656": {
 "data": {
@@ -7125,7 +7117,7 @@
 "openalex": "https://openalex.org/W7238887932",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.27712": {
 "data": {
@@ -7133,7 +7125,7 @@
 "openalex": "https://openalex.org/W7238745472",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.27816": {
 "data": {
@@ -7141,7 +7133,7 @@
 "openalex": "https://openalex.org/W7238878581",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.27899": {
 "data": {
@@ -7149,7 +7141,7 @@
 "openalex": "https://openalex.org/W7238815920",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.27961": {
 "data": {
@@ -7157,7 +7149,7 @@
 "openalex": "https://openalex.org/W7238805554",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.28139": {
 "data": {
@@ -7165,7 +7157,7 @@
 "openalex": "https://openalex.org/W7239407268",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.28148": {
 "data": {
@@ -7173,7 +7165,7 @@
 "openalex": "https://openalex.org/W7239345915",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.28416": {
 "data": {
@@ -7181,7 +7173,7 @@
 "openalex": "https://openalex.org/W7239347851",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.28485": {
 "data": {
@@ -7189,7 +7181,7 @@
 "openalex": "https://openalex.org/W7239364663",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.28493": {
 "data": {
@@ -7197,15 +7189,15 @@
 "openalex": "https://openalex.org/W7239379748",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.28506": {
 "data": {
-"citationCount": 0,
+"citationCount": 1,
 "openalex": "https://openalex.org/W7239345890",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.28543": {
 "data": {
@@ -7213,7 +7205,7 @@
 "openalex": "https://openalex.org/W7239429119",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.28627": {
 "data": {
@@ -7221,7 +7213,7 @@
 "openalex": "https://openalex.org/W7239370791",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.28711": {
 "data": {
@@ -7229,7 +7221,7 @@
 "openalex": "https://openalex.org/W7239378581",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.28721": {
 "data": {
@@ -7237,7 +7229,7 @@
 "openalex": "https://openalex.org/W7239441466",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.28744": {
 "data": {
@@ -7245,7 +7237,7 @@
 "openalex": "https://openalex.org/W7239411938",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.28766": {
 "data": {
@@ -7253,7 +7245,7 @@
 "openalex": "https://openalex.org/W7239381604",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.28850": {
 "data": {
@@ -7261,7 +7253,7 @@
 "openalex": "https://openalex.org/W7239388343",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.28927": {
 "data": {
@@ -7269,7 +7261,7 @@
 "openalex": "https://openalex.org/W7239363083",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.28929": {
 "data": {
@@ -7277,7 +7269,7 @@
 "openalex": "https://openalex.org/W7239376374",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.29034": {
 "data": {
@@ -7285,7 +7277,7 @@
 "openalex": "https://openalex.org/W7239418437",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.29116": {
 "data": {
@@ -7293,7 +7285,7 @@
 "openalex": "https://openalex.org/W7239345236",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.29278": {
 "data": {
@@ -7301,7 +7293,7 @@
 "openalex": "https://openalex.org/W7239399584",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.29451": {
 "data": {
@@ -7309,7 +7301,7 @@
 "openalex": "https://openalex.org/W7239360098",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.29462": {
 "data": {
@@ -7317,7 +7309,7 @@
 "openalex": "https://openalex.org/W7239382073",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.29464": {
 "data": {
@@ -7325,7 +7317,7 @@
 "openalex": "https://openalex.org/W7239416588",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.29507": {
 "data": {
@@ -7333,7 +7325,7 @@
 "openalex": "https://openalex.org/W7239364343",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.29529": {
 "data": {
@@ -7341,7 +7333,7 @@
 "openalex": "https://openalex.org/W7239420730",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.29545": {
 "data": {
@@ -7349,7 +7341,7 @@
 "openalex": "https://openalex.org/W7239430273",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.29551": {
 "data": {
@@ -7357,7 +7349,7 @@
 "openalex": "https://openalex.org/W7239397859",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.29626": {
 "data": {
@@ -7365,7 +7357,7 @@
 "openalex": "https://openalex.org/W7239405994",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.29630": {
 "data": {
@@ -7373,7 +7365,7 @@
 "openalex": "https://openalex.org/W7239415511",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.29698": {
 "data": {
@@ -7381,7 +7373,7 @@
 "openalex": "https://openalex.org/W7239399550",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.29753": {
 "data": {
@@ -7389,7 +7381,7 @@
 "openalex": "https://openalex.org/W7239345241",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.29832": {
 "data": {
@@ -7397,7 +7389,7 @@
 "openalex": "https://openalex.org/W7239380248",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.29944": {
 "data": {
@@ -7405,7 +7397,7 @@
 "openalex": "https://openalex.org/W7239419521",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.29965": {
 "data": {
@@ -7413,7 +7405,7 @@
 "openalex": "https://openalex.org/W7239425369",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.30148": {
 "data": {
@@ -7421,7 +7413,7 @@
 "openalex": "https://openalex.org/W7239417042",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.30150": {
 "data": {
@@ -7429,7 +7421,7 @@
 "openalex": "https://openalex.org/W7239407888",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.30225": {
 "data": {
@@ -7437,7 +7429,7 @@
 "openalex": "https://openalex.org/W7239406253",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.30252": {
 "data": {
@@ -7445,7 +7437,7 @@
 "openalex": "https://openalex.org/W7239384405",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.30257": {
 "data": {
@@ -7453,7 +7445,7 @@
 "openalex": "https://openalex.org/W7239441841",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.30267": {
 "data": {
@@ -7461,7 +7453,7 @@
 "openalex": "https://openalex.org/W7239431557",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.30298": {
 "data": {
@@ -7469,7 +7461,7 @@
 "openalex": "https://openalex.org/W7239423187",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.30303": {
 "data": {
@@ -7477,7 +7469,7 @@
 "openalex": "https://openalex.org/W7239394445",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.30315": {
 "data": {
@@ -7485,7 +7477,7 @@
 "openalex": "https://openalex.org/W7239389752",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.30366": {
 "data": {
@@ -7493,7 +7485,7 @@
 "openalex": "https://openalex.org/W7239406592",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.30516": {
 "data": {
@@ -7501,7 +7493,7 @@
 "openalex": "https://openalex.org/W7239363374",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.30645": {
 "data": {
@@ -7509,7 +7501,7 @@
 "openalex": "https://openalex.org/W7239412376",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.30690": {
 "data": {
@@ -7517,7 +7509,7 @@
 "openalex": "https://openalex.org/W7239400580",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.30724": {
 "data": {
@@ -7525,7 +7517,7 @@
 "openalex": "https://openalex.org/W7239393541",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.30725": {
 "data": {
@@ -7533,7 +7525,7 @@
 "openalex": "https://openalex.org/W7239386422",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.30796": {
 "data": {
@@ -7541,15 +7533,15 @@
 "openalex": "https://openalex.org/W7239408707",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.30854": {
 "data": {
-"citationCount": 0,
+"citationCount": 1,
 "openalex": "https://openalex.org/W7239350384",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.30923": {
 "data": {
@@ -7557,7 +7549,7 @@
 "openalex": "https://openalex.org/W7239445347",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.31052": {
 "data": {
@@ -7565,7 +7557,7 @@
 "openalex": "https://openalex.org/W7239423981",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.31296": {
 "data": {
@@ -7573,7 +7565,7 @@
 "openalex": "https://openalex.org/W7239721529",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.31346": {
 "data": {
@@ -7581,7 +7573,7 @@
 "openalex": "https://openalex.org/W7239745171",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.31365": {
 "data": {
@@ -7589,7 +7581,7 @@
 "openalex": "https://openalex.org/W7239888402",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.31397": {
 "data": {
@@ -7597,15 +7589,15 @@
 "openalex": "https://openalex.org/W7239737052",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.31495": {
 "data": {
-"citationCount": 0,
+"citationCount": 1,
 "openalex": "https://openalex.org/W7239856324",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.31779": {
 "data": {
@@ -7613,7 +7605,7 @@
 "openalex": "https://openalex.org/W7239837918",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.31851": {
 "data": {
@@ -7621,7 +7613,7 @@
 "openalex": "https://openalex.org/W7239866169",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.31876": {
 "data": {
@@ -7629,7 +7621,7 @@
 "openalex": "https://openalex.org/W7239873895",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.31909": {
 "data": {
@@ -7637,7 +7629,7 @@
 "openalex": "https://openalex.org/W7239835519",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.31942": {
 "data": {
@@ -7645,7 +7637,7 @@
 "openalex": "https://openalex.org/W7239870411",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.32015": {
 "data": {
@@ -7653,7 +7645,7 @@
 "openalex": "https://openalex.org/W7239881594",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.32071": {
 "data": {
@@ -7661,15 +7653,11 @@
 "openalex": "https://openalex.org/W7239903742",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.32215": {
-"data": {
-"citationCount": 0,
-"openalex": "https://openalex.org/W7239751911",
-"venue": ""
-},
-"fetched": "2026-12-07"
+"data": null,
+"fetched": "2026-12-14"
 },
 "2611.32330": {
 "data": {
@@ -7677,7 +7665,7 @@
 "openalex": "https://openalex.org/W7239905132",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.32353": {
 "data": {
@@ -7685,7 +7673,7 @@
 "openalex": "https://openalex.org/W7239810345",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.32400": {
 "data": {
@@ -7693,7 +7681,7 @@
 "openalex": "https://openalex.org/W7239872055",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.32472": {
 "data": {
@@ -7701,15 +7689,15 @@
 "openalex": "https://openalex.org/W7239723194",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.32498": {
 "data": {
-"citationCount": 0,
+"citationCount": 1,
 "openalex": "https://openalex.org/W7239810690",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.32777": {
 "data": {
@@ -7717,7 +7705,7 @@
 "openalex": "https://openalex.org/W7239778408",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.33112": {
 "data": {
@@ -7725,7 +7713,7 @@
 "openalex": "https://openalex.org/W7239788974",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.33299": {
 "data": {
@@ -7733,7 +7721,7 @@
 "openalex": "https://openalex.org/W7240065066",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.33328": {
 "data": {
@@ -7741,7 +7729,7 @@
 "openalex": "https://openalex.org/W7240056160",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.33345": {
 "data": {
@@ -7749,7 +7737,7 @@
 "openalex": "https://openalex.org/W7240030743",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.33411": {
 "data": {
@@ -7757,7 +7745,7 @@
 "openalex": "https://openalex.org/W7240030923",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.33475": {
 "data": {
@@ -7765,7 +7753,7 @@
 "openalex": "https://openalex.org/W7240043401",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.33498": {
 "data": {
@@ -7773,7 +7761,7 @@
 "openalex": "https://openalex.org/W7240068738",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.33499": {
 "data": {
@@ -7781,7 +7769,7 @@
 "openalex": "https://openalex.org/W7240042000",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.33642": {
 "data": {
@@ -7789,7 +7777,7 @@
 "openalex": "https://openalex.org/W7240036554",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.33767": {
 "data": {
@@ -7797,7 +7785,7 @@
 "openalex": "https://openalex.org/W7240047297",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.33799": {
 "data": {
@@ -7805,7 +7793,7 @@
 "openalex": "https://openalex.org/W7240035210",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.33808": {
 "data": {
@@ -7813,7 +7801,7 @@
 "openalex": "https://openalex.org/W7240024752",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.33847": {
 "data": {
@@ -7821,7 +7809,7 @@
 "openalex": "https://openalex.org/W7240085665",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.33852": {
 "data": {
@@ -7829,7 +7817,7 @@
 "openalex": "https://openalex.org/W7240091276",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.33854": {
 "data": {
@@ -7837,7 +7825,7 @@
 "openalex": "https://openalex.org/W7240025255",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.33861": {
 "data": {
@@ -7845,7 +7833,7 @@
 "openalex": "https://openalex.org/W7240090145",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.33871": {
 "data": {
@@ -7853,7 +7841,7 @@
 "openalex": "https://openalex.org/W7240100547",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.33898": {
 "data": {
@@ -7861,7 +7849,7 @@
 "openalex": "https://openalex.org/W7240065942",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.33974": {
 "data": {
@@ -7869,7 +7857,7 @@
 "openalex": "https://openalex.org/W7240036700",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.34064": {
 "data": {
@@ -7877,7 +7865,7 @@
 "openalex": "https://openalex.org/W7240059913",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.34096": {
 "data": {
@@ -7885,7 +7873,7 @@
 "openalex": "https://openalex.org/W7240097154",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.34099": {
 "data": {
@@ -7893,7 +7881,7 @@
 "openalex": "https://openalex.org/W7240075332",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.34135": {
 "data": {
@@ -7901,7 +7889,7 @@
 "openalex": "https://openalex.org/W7240029670",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.34159": {
 "data": {
@@ -7909,7 +7897,7 @@
 "openalex": "https://openalex.org/W7240027143",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.34235": {
 "data": {
@@ -7917,7 +7905,7 @@
 "openalex": "https://openalex.org/W7240060206",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.34272": {
 "data": {
@@ -7925,7 +7913,7 @@
 "openalex": "https://openalex.org/W7240056022",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.34366": {
 "data": {
@@ -7933,7 +7921,7 @@
 "openalex": "https://openalex.org/W7240073302",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.34544": {
 "data": {
@@ -7941,7 +7929,7 @@
 "openalex": "https://openalex.org/W7240103574",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.34554": {
 "data": {
@@ -7949,7 +7937,7 @@
 "openalex": "https://openalex.org/W7240102835",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.34683": {
 "data": {
@@ -7957,7 +7945,7 @@
 "openalex": "https://openalex.org/W7240072496",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.34700": {
 "data": {
@@ -7965,7 +7953,7 @@
 "openalex": "https://openalex.org/W7240094965",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.34916": {
 "data": {
@@ -7973,7 +7961,7 @@
 "openalex": "https://openalex.org/W7240096007",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.35089": {
 "data": {
@@ -7981,7 +7969,7 @@
 "openalex": "https://openalex.org/W7241650741",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.35193": {
 "data": {
@@ -7989,7 +7977,7 @@
 "openalex": "https://openalex.org/W7241657545",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.35360": {
 "data": {
@@ -7997,7 +7985,7 @@
 "openalex": "https://openalex.org/W7241593261",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.35799": {
 "data": {
@@ -8005,7 +7993,7 @@
 "openalex": "https://openalex.org/W7241663152",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.35813": {
 "data": {
@@ -8013,7 +8001,7 @@
 "openalex": "https://openalex.org/W7241589741",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.35841": {
 "data": {
@@ -8021,15 +8009,15 @@
 "openalex": "https://openalex.org/W7241639947",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.36011": {
 "data": {
-"citationCount": 0,
+"citationCount": 1,
 "openalex": "https://openalex.org/W7241589597",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.36029": {
 "data": {
@@ -8037,7 +8025,7 @@
 "openalex": "https://openalex.org/W7241642563",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.36049": {
 "data": {
@@ -8045,7 +8033,7 @@
 "openalex": "https://openalex.org/W7241602751",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.36114": {
 "data": {
@@ -8053,7 +8041,7 @@
 "openalex": "https://openalex.org/W7241621518",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.36144": {
 "data": {
@@ -8061,7 +8049,7 @@
 "openalex": "https://openalex.org/W7241603204",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.36238": {
 "data": {
@@ -8069,7 +8057,7 @@
 "openalex": "https://openalex.org/W7241629385",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.36437": {
 "data": {
@@ -8077,7 +8065,7 @@
 "openalex": "https://openalex.org/W7241665111",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.36468": {
 "data": {
@@ -8085,7 +8073,7 @@
 "openalex": "https://openalex.org/W7241636510",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.36748": {
 "data": {
@@ -8093,7 +8081,7 @@
 "openalex": "https://openalex.org/W7241647242",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.36903": {
 "data": {
@@ -8101,7 +8089,7 @@
 "openalex": "https://openalex.org/W7241584094",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.37325": {
 "data": {
@@ -8109,7 +8097,7 @@
 "openalex": "https://openalex.org/W7241602756",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.37402": {
 "data": {
@@ -8117,7 +8105,7 @@
 "openalex": "https://openalex.org/W7241599549",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.37522": {
 "data": {
@@ -8125,7 +8113,7 @@
 "openalex": "https://openalex.org/W7241673591",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.37562": {
 "data": {
@@ -8133,7 +8121,7 @@
 "openalex": "https://openalex.org/W7241598002",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.37628": {
 "data": {
@@ -8141,7 +8129,7 @@
 "openalex": "https://openalex.org/W7241662051",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.37677": {
 "data": {
@@ -8149,7 +8137,7 @@
 "openalex": "https://openalex.org/W7241646175",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.37715": {
 "data": {
@@ -8157,7 +8145,7 @@
 "openalex": "https://openalex.org/W7241597514",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.37853": {
 "data": {
@@ -8165,7 +8153,7 @@
 "openalex": "https://openalex.org/W7241667314",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.37866": {
 "data": {
@@ -8173,15 +8161,15 @@
 "openalex": "https://openalex.org/W7241645509",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.37922": {
 "data": {
-"citationCount": 0,
+"citationCount": 1,
 "openalex": "https://openalex.org/W7241598864",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.38257": {
 "data": {
@@ -8189,7 +8177,7 @@
 "openalex": "https://openalex.org/W7242014422",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.38326": {
 "data": {
@@ -8197,7 +8185,7 @@
 "openalex": "https://openalex.org/W7241948952",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.38374": {
 "data": {
@@ -8205,7 +8193,7 @@
 "openalex": "https://openalex.org/W7241940528",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.38732": {
 "data": {
@@ -8213,7 +8201,7 @@
 "openalex": "https://openalex.org/W7241966135",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.39023": {
 "data": {
@@ -8221,7 +8209,7 @@
 "openalex": "https://openalex.org/W7241967368",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.39661": {
 "data": {
@@ -8229,7 +8217,7 @@
 "openalex": "https://openalex.org/W7241961730",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.39899": {
 "data": {
@@ -8237,7 +8225,7 @@
 "openalex": "https://openalex.org/W7241963074",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.39946": {
 "data": {
@@ -8245,7 +8233,7 @@
 "openalex": "https://openalex.org/W7241956200",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.40022": {
 "data": {
@@ -8253,7 +8241,7 @@
 "openalex": "https://openalex.org/W7241952845",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.40118": {
 "data": {
@@ -8261,15 +8249,15 @@
 "openalex": "https://openalex.org/W7241964832",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.40134": {
 "data": {
-"citationCount": 0,
+"citationCount": 1,
 "openalex": "https://openalex.org/W7242016803",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.40254": {
 "data": {
@@ -8277,7 +8265,11 @@
 "openalex": "https://openalex.org/W7242025469",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
+},
+"2611.40456": {
+"data": null,
+"fetched": "2026-12-14"
 },
 "2611.40634": {
 "data": {
@@ -8285,11 +8277,11 @@
 "openalex": "https://openalex.org/W7241977086",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.40696": {
 "data": null,
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.40759": {
 "data": {
@@ -8297,7 +8289,7 @@
 "openalex": "https://openalex.org/W7241949981",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.40868": {
 "data": {
@@ -8305,7 +8297,7 @@
 "openalex": "https://openalex.org/W7241999360",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.40907": {
 "data": {
@@ -8313,7 +8305,15 @@
 "openalex": "https://openalex.org/W7241947501",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
+},
+"2611.40958": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7241967446",
+"venue": ""
+},
+"fetched": "2026-12-14"
 },
 "2611.40959": {
 "data": {
@@ -8321,7 +8321,7 @@
 "openalex": "https://openalex.org/W7241957868",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.41014": {
 "data": {
@@ -8329,7 +8329,7 @@
 "openalex": "https://openalex.org/W7241988098",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.41095": {
 "data": {
@@ -8337,7 +8337,15 @@
 "openalex": "https://openalex.org/W7241956756",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
+},
+"2611.41265": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7241991389",
+"venue": ""
+},
+"fetched": "2026-12-14"
 },
 "2611.41325": {
 "data": {
@@ -8345,7 +8353,7 @@
 "openalex": "https://openalex.org/W7242028852",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.41422": {
 "data": {
@@ -8353,7 +8361,7 @@
 "openalex": "https://openalex.org/W7242011044",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.41571": {
 "data": {
@@ -8361,7 +8369,7 @@
 "openalex": "https://openalex.org/W7241977404",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.41586": {
 "data": {
@@ -8369,7 +8377,7 @@
 "openalex": "https://openalex.org/W7241977493",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.41716": {
 "data": {
@@ -8377,7 +8385,7 @@
 "openalex": "https://openalex.org/W7241964663",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2611.41719": {
 "data": {
@@ -8385,7 +8393,7 @@
 "openalex": "https://openalex.org/W7242015075",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2612.00049": {
 "data": {
@@ -8393,7 +8401,7 @@
 "openalex": "https://openalex.org/W7242029798",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2612.00261": {
 "data": {
@@ -8401,7 +8409,7 @@
 "openalex": "https://openalex.org/W7242030140",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2612.00315": {
 "data": {
@@ -8409,7 +8417,7 @@
 "openalex": "https://openalex.org/W7242030447",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2612.00435": {
 "data": {
@@ -8417,7 +8425,15 @@
 "openalex": "https://openalex.org/W7242030082",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
+},
+"2612.00460": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242029818",
+"venue": ""
+},
+"fetched": "2026-12-14"
 },
 "2612.00595": {
 "data": {
@@ -8425,7 +8441,55 @@
 "openalex": "https://openalex.org/W7242030281",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
+},
+"2612.00679": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242029824",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.00698": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242030340",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.00732": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242030029",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.00761": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242087285",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.00924": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242075430",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.00931": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242111444",
+"venue": ""
+},
+"fetched": "2026-12-14"
 },
 "2612.01104": {
 "data": {
@@ -8433,15 +8497,31 @@
 "openalex": "https://openalex.org/W7242105138",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
+},
+"2612.01368": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7238110698",
+"venue": ""
+},
+"fetched": "2026-12-14"
 },
 "2612.01428": {
 "data": {
-"citationCount": 0,
+"citationCount": 1,
 "openalex": "https://openalex.org/W7242222569",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
+},
+"2612.01481": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242139546",
+"venue": ""
+},
+"fetched": "2026-12-14"
 },
 "2612.01515": {
 "data": {
@@ -8449,7 +8529,7 @@
 "openalex": "https://openalex.org/W7242141508",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2612.01548": {
 "data": {
@@ -8457,11 +8537,27 @@
 "openalex": "https://openalex.org/W7242266900",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2612.01689": {
 "data": null,
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
+},
+"2612.01725": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242119133",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.01742": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242085256",
+"venue": ""
+},
+"fetched": "2026-12-14"
 },
 "2612.01776": {
 "data": {
@@ -8469,7 +8565,15 @@
 "openalex": "https://openalex.org/W7242205762",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
+},
+"2612.01854": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242129691",
+"venue": ""
+},
+"fetched": "2026-12-14"
 },
 "2612.01906": {
 "data": {
@@ -8477,7 +8581,7 @@
 "openalex": "https://openalex.org/W7242188771",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2612.02098": {
 "data": {
@@ -8485,7 +8589,7 @@
 "openalex": "https://openalex.org/W7242167789",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2612.02174": {
 "data": {
@@ -8493,7 +8597,7 @@
 "openalex": "https://openalex.org/W7242327514",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2612.02342": {
 "data": {
@@ -8501,7 +8605,7 @@
 "openalex": "https://openalex.org/W7242201497",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2612.02760": {
 "data": {
@@ -8509,7 +8613,23 @@
 "openalex": "https://openalex.org/W7242346496",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
+},
+"2612.02960": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242345900",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.02971": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242346188",
+"venue": ""
+},
+"fetched": "2026-12-14"
 },
 "2612.03009": {
 "data": {
@@ -8517,7 +8637,7 @@
 "openalex": "https://openalex.org/W7242345824",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2612.03062": {
 "data": {
@@ -8525,7 +8645,7 @@
 "openalex": "https://openalex.org/W7242346058",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2612.03170": {
 "data": {
@@ -8533,7 +8653,7 @@
 "openalex": "https://openalex.org/W7242345901",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2612.03193": {
 "data": {
@@ -8541,7 +8661,23 @@
 "openalex": "https://openalex.org/W7242345859",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
+},
+"2612.03251": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242346237",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.03300": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242410210",
+"venue": ""
+},
+"fetched": "2026-12-14"
 },
 "2612.03316": {
 "data": {
@@ -8549,7 +8685,15 @@
 "openalex": "https://openalex.org/W7242421072",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
+},
+"2612.03355": {
+"data": {
+"citationCount": 2,
+"openalex": "https://openalex.org/W7242511741",
+"venue": ""
+},
+"fetched": "2026-12-14"
 },
 "2612.03367": {
 "data": {
@@ -8557,7 +8701,23 @@
 "openalex": "https://openalex.org/W7242450221",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
+},
+"2612.03390": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242530063",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.03441": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242523161",
+"venue": ""
+},
+"fetched": "2026-12-14"
 },
 "2612.03482": {
 "data": {
@@ -8565,7 +8725,47 @@
 "openalex": "https://openalex.org/W7242516745",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
+},
+"2612.03532": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242469628",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.03553": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242503322",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.03562": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242465259",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.03629": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242376508",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.03639": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242430621",
+"venue": ""
+},
+"fetched": "2026-12-14"
 },
 "2612.03743": {
 "data": {
@@ -8573,7 +8773,15 @@
 "openalex": "https://openalex.org/W7242510534",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
+},
+"2612.03745": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242438655",
+"venue": ""
+},
+"fetched": "2026-12-14"
 },
 "2612.03770": {
 "data": {
@@ -8581,7 +8789,15 @@
 "openalex": "https://openalex.org/W7242479802",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
+},
+"2612.04039": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242382406",
+"venue": ""
+},
+"fetched": "2026-12-14"
 },
 "2612.04086": {
 "data": {
@@ -8589,7 +8805,7 @@
 "openalex": "https://openalex.org/W7242455454",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2612.04207": {
 "data": {
@@ -8597,7 +8813,15 @@
 "openalex": "https://openalex.org/W7242461272",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
+},
+"2612.04259": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242382694",
+"venue": ""
+},
+"fetched": "2026-12-14"
 },
 "2612.04316": {
 "data": {
@@ -8605,7 +8829,7 @@
 "openalex": "https://openalex.org/W7242402917",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2612.04489": {
 "data": {
@@ -8613,7 +8837,7 @@
 "openalex": "https://openalex.org/W7242543364",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2612.04518": {
 "data": {
@@ -8621,7 +8845,23 @@
 "openalex": "https://openalex.org/W7242542689",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
+},
+"2612.04644": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242542513",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.04711": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242542439",
+"venue": ""
+},
+"fetched": "2026-12-14"
 },
 "2612.04815": {
 "data": {
@@ -8629,7 +8869,55 @@
 "openalex": "https://openalex.org/W7242543381",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
+},
+"2612.04837": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242543217",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.04844": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242543402",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.04845": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242543002",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.04857": {
+"data": {
+"citationCount": 1,
+"openalex": "https://openalex.org/W7242542644",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.04912": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242543112",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.04928": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242542410",
+"venue": ""
+},
+"fetched": "2026-12-14"
 },
 "2612.04983": {
 "data": {
@@ -8637,7 +8925,7 @@
 "openalex": "https://openalex.org/W7242543322",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
 },
 "2612.04988": {
 "data": {
@@ -8645,7 +8933,15 @@
 "openalex": "https://openalex.org/W7242542420",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
+},
+"2612.05066": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242542627",
+"venue": ""
+},
+"fetched": "2026-12-14"
 },
 "2612.05136": {
 "data": {
@@ -8653,7 +8949,19 @@
 "openalex": "https://openalex.org/W7242542723",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
+},
+"2612.05195": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242542455",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.05234": {
+"data": null,
+"fetched": "2026-12-14"
 },
 "2612.05337": {
 "data": {
@@ -8661,7 +8969,39 @@
 "openalex": "https://openalex.org/W7242542516",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
+},
+"2612.05580": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242641686",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.05593": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242581126",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.05645": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242576740",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.05684": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242571299",
+"venue": ""
+},
+"fetched": "2026-12-14"
 },
 "2612.05692": {
 "data": {
@@ -8669,7 +9009,15 @@
 "openalex": "https://openalex.org/W7242640627",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
+},
+"2612.05710": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242585133",
+"venue": ""
+},
+"fetched": "2026-12-14"
 },
 "2612.05722": {
 "data": {
@@ -8677,7 +9025,31 @@
 "openalex": "https://openalex.org/W7242579178",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
+},
+"2612.05730": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242629095",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.05769": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242593535",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.05814": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242649224",
+"venue": ""
+},
+"fetched": "2026-12-14"
 },
 "2612.05947": {
 "data": {
@@ -8685,15 +9057,55 @@
 "openalex": "https://openalex.org/W7242613713",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
+},
+"2612.06033": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242624674",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.06046": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242634987",
+"venue": ""
+},
+"fetched": "2026-12-14"
 },
 "2612.06080": {
 "data": {
-"citationCount": 0,
+"citationCount": 1,
 "openalex": "https://openalex.org/W7242589579",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
+},
+"2612.06109": {
+"data": {
+"citationCount": 1,
+"openalex": "https://openalex.org/W7242638370",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.06124": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242560845",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.06137": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242572537",
+"venue": ""
+},
+"fetched": "2026-12-14"
 },
 "2612.06205": {
 "data": {
@@ -8701,26 +9113,1490 @@
 "openalex": "https://openalex.org/W7242651843",
 "venue": ""
 },
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
+},
+"2612.06225": {
+"data": {
+"citationCount": 1,
+"openalex": "https://openalex.org/W7242565533",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.06321": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7242578491",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.06396": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247340739",
+"venue": ""
+},
+"fetched": "2026-12-14"
 },
 "2612.06411": {
-"data": null,
-"fetched": "2026-12-07"
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247340536",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.06417": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247340844",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.06459": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247341195",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.06470": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247341270",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.06516": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247340588",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.06537": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247340854",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.06583": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247341329",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.06604": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247340804",
+"venue": ""
+},
+"fetched": "2026-12-14"
 },
 "2612.06679": {
-"data": null,
-"fetched": "2026-12-07"
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247341255",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.06688": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247341044",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.06733": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247340668",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.06753": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247340508",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.06784": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247341289",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.06785": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247340811",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.06828": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247340639",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.06871": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247340477",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.06880": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247340877",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.06917": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247340604",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.06959": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247340873",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.07018": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247341144",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.07142": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247340988",
+"venue": ""
+},
+"fetched": "2026-12-14"
 },
 "2612.07202": {
-"data": null,
-"fetched": "2026-12-07"
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247341082",
+"venue": ""
+},
+"fetched": "2026-12-14"
 },
 "2612.07326": {
-"data": null,
-"fetched": "2026-12-07"
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247341128",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.07339": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247341370",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.07380": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247578252",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.07400": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247706759",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.07464": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247805239",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.07481": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247589198",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.07487": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247639755",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.07620": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247735166",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.07730": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247628244",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.07780": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247781116",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.07809": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247786495",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.07832": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247645560",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.07883": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247788075",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.07899": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247578016",
+"venue": ""
+},
+"fetched": "2026-12-14"
 },
 "2612.07917": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247723241",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.08202": {
+"data": {
+"citationCount": 1,
+"openalex": "https://openalex.org/W7247811959",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.08214": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247811942",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.08245": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247812070",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.08417": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247811994",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.08589": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247811744",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.08605": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247811511",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.08625": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247811489",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.08630": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247811898",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.08693": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247811583",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.08710": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247812656",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.08831": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247811933",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.08854": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247812330",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.08966": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247812233",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.09008": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247812693",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.09057": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247811649",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.09060": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7247811710",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.09122": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248817282",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.09190": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248868583",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.09203": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248755625",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.09319": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248833969",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.09323": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248811890",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.09367": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248853028",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.09422": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248760111",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.09442": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248846886",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.09586": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248800908",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.09697": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248807222",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.09736": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248837953",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.09742": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248872492",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.09764": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248788845",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.10039": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248832570",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.10205": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248832421",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.10217": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248826194",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.10230": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248865019",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.10262": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248857178",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.10351": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248770348",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.10532": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248843733",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.10557": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248763461",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.10578": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248796911",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.10625": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248801166",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.10645": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248864334",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.10985": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248756850",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.11158": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248787269",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.11172": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248825551",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.11260": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248842414",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.11458": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248763061",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.11463": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248841019",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.11491": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248791848",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.11514": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248872395",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.11660": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248853885",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.11683": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248864060",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.11822": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7225990466",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.11863": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248879189",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.11953": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248880510",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.11980": {
 "data": null,
-"fetched": "2026-12-07"
+"fetched": "2026-12-14"
+},
+"2612.12137": {
+"data": null,
+"fetched": "2026-12-14"
+},
+"2612.12161": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248879454",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.12193": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248880446",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.12203": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248879688",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.12212": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248879643",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.12274": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248880213",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.12308": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248880067",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.12433": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248878978",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.12536": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248880520",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.12618": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248879736",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.12646": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248880307",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.12649": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248879114",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.12653": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248879714",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.12661": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248880252",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.12704": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7248880089",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.12857": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7249843662",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.13187": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7249841906",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.13188": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7249960238",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.13337": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7249591563",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.13421": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7249902961",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.13429": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7249465848",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.13451": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7249378338",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.13470": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7249670108",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.13501": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7249961241",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.13536": {
+"data": null,
+"fetched": "2026-12-14"
+},
+"2612.13632": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7249892713",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.13636": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7249692185",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.13694": {
+"data": {
+"citationCount": 1,
+"openalex": "https://openalex.org/W7249877436",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.13799": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250141647",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.13818": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250141718",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.13890": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250142171",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.13903": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250142220",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.13928": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250141939",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.14004": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250141891",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.14069": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250142236",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.14088": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250141932",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.14239": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250142170",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.14242": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250141871",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.14274": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250142417",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.14324": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250141982",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.14329": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250142160",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.14389": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250142248",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.14528": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250142418",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.14608": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250142395",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.14831": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250198850",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.14859": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250250971",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.14889": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250238100",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.14892": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250213686",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.14896": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250266342",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.14960": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250264892",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.14968": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250246039",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.15220": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250269309",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.15240": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250233527",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.15297": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250247942",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.15320": {
+"data": {
+"citationCount": 1,
+"openalex": "https://openalex.org/W7250212243",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.15417": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250218853",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.15429": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250205469",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.15489": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250198167",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.15633": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250277741",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.15635": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250277226",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.15713": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250276892",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.15861": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7249418136",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.15901": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250277468",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.16195": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250277323",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.16296": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250277219",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.16303": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250277729",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.16362": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250277352",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.16409": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250277430",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.16458": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250276952",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.16587": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250349938",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.16599": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250375882",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.16620": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250404403",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.16668": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250369800",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.16703": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250350475",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.16717": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250406101",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.16719": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250383034",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.16723": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250404566",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.16786": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250367505",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.16805": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250354088",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.16821": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250369902",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.16835": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250359179",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.16927": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250374233",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.17172": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250347357",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.17253": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250350990",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.17262": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250399224",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.17341": {
+"data": {
+"citationCount": 0,
+"openalex": "https://openalex.org/W7250372119",
+"venue": ""
+},
+"fetched": "2026-12-14"
+},
+"2612.17531": {
+"data": null,
+"fetched": "2026-12-14"
+},
+"2612.17545": {
+"data": null,
+"fetched": "2026-12-14"
+},
+"2612.17602": {
+"data": null,
+"fetched": "2026-12-14"
+},
+"2612.17650": {
+"data": null,
+"fetched": "2026-12-14"
+},
+"2612.18015": {
+"data": null,
+"fetched": "2026-12-14"
+},
+"2612.18172": {
+"data": null,
+"fetched": "2026-12-14"
+},
+"2612.18210": {
+"data": null,
+"fetched": "2026-12-14"
+},
+"2612.18435": {
+"data": null,
+"fetched": "2026-12-14"
+},
+"2612.18444": {
+"data": null,
+"fetched": "2026-12-14"
+},
+"2612.18517": {
+"data": null,
+"fetched": "2026-12-14"
+},
+"2612.18622": {
+"data": null,
+"fetched": "2026-12-14"
+},
+"2612.18730": {
+"data": null,
+"fetched": "2026-12-14"
+},
+"2612.18912": {
+"data": null,
+"fetched": "2026-12-14"
+},
+"2612.18968": {
+"data": null,
+"fetched": "2026-12-14"
 }
 }
